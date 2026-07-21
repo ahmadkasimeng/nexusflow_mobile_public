@@ -1,0 +1,67 @@
+name: Flutter CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: flutter-ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+
+    steps:
+      - name: Check out source
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Java
+        uses: actions/setup-java@c1e323688fd81a25caa38c78aa6df2d33d3e20d9 # v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2
+        with:
+          channel: stable
+          flutter-version: 3.35.6
+          cache: true
+
+      - name: Install dependencies
+        run: flutter pub get --enforce-lockfile
+
+      - name: Verify formatting
+        run: dart format --output=none --set-exit-if-changed lib test
+
+      - name: Analyze
+        run: flutter analyze
+
+      - name: Test
+        run: >-
+          flutter test
+          --dart-define-from-file=config/environment.example.json
+
+      - name: Test explicitly enabled local transport policy
+        run: >-
+          flutter test test/core/services/mqtt_insecure_local_mode_test.dart
+          --dart-define=API_BASE_URL=https://api.example.com
+          --dart-define=ALLOW_INSECURE_LOCAL_MODE=true
+
+      - name: Build Android debug APK
+        run: >-
+          flutter build apk --debug
+          --dart-define-from-file=config/environment.example.json
+
+      - name: Build Android profile APK with release network policy
+        run: >-
+          flutter build apk --profile
+          --dart-define-from-file=config/environment.example.json

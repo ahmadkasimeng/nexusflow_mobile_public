@@ -1,0 +1,101 @@
+# Miscellaneous
+*.class
+*.log
+*.log.*
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+.refrence/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# This repository publishes and supports only the Android application runner.
+/docs/
+/outputs/
+/web/
+/windows/
+
+# Keep the shared Flutter launch configuration while leaving personal editor
+# settings, tasks, and extension state local.
+/.vscode/*
+!/.vscode/launch.json
+/.agents/
+
+# Local environments, credentials, and signing material
+.env*
+!.env.example
+!.env.*.example
+/config/environment.json
+!/config/environment.example.json
+*firebase-adminsdk*.json
+*service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.crt
+*.cer
+*.der
+*.mobileprovision
+*.provisionprofile
+**/key.properties
+
+# Office temporary and lock files
+*.tmp
+~$*.doc*
+~$*.xls*
+~$*.ppt*
+
+# Diagnostic output
+/logs/
+log*.txt
+test_log*.txt
+*_log.txt
+*_output.txt
+analyze_output.txt
+iot_module_debug.txt
+*.stacktrace
+*.trace
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+/dist/
+/artifacts/
+*.apk
+*.aab
+*.apks
+*.ipa
+*.xcarchive
+*.dSYM.zip
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+/android/.kotlin/

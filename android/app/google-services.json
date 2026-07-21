@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "957887215582",
+    "project_id": "nexusflow-iot",
+    "storage_bucket": "nexusflow-iot.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:957887215582:android:76d7f95e1988b4dfd94f4f",
+        "android_client_info": {
+          "package_name": "com.akdevworks.nexusflow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAeYEV_GM-HI-cOW5G7tbMgvprh_Euln2U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:957887215582:android:300921da1ef3445dd94f4f",
+        "android_client_info": {
+          "package_name": "com.akdevworks.nexusflow.debug"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAeYEV_GM-HI-cOW5G7tbMgvprh_Euln2U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

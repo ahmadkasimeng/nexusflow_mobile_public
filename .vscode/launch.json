@@ -1,0 +1,40 @@
+{
+  // Ctrl+F5 uses the selected configuration and still applies toolArgs.
+  // Keep the real environment file local; config/environment.json is ignored.
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "NexusFlow (debug)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "cwd": "${workspaceFolder}",
+      "flutterMode": "debug",
+      "toolArgs": [
+        "--dart-define-from-file=config/environment.json"
+      ]
+    },
+    {
+      "name": "NexusFlow (profile)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "cwd": "${workspaceFolder}",
+      "flutterMode": "profile",
+      "toolArgs": [
+        "--dart-define-from-file=config/environment.json"
+      ]
+    },
+    {
+      "name": "NexusFlow (release)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "cwd": "${workspaceFolder}",
+      "flutterMode": "release",
+      "toolArgs": [
+        "--dart-define-from-file=config/environment.json"
+      ]
+    }
+  ]
+}

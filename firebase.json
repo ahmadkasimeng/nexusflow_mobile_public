@@ -1,0 +1,21 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "nexusflow-iot",
+          "appId": "1:957887215582:android:76d7f95e1988b4dfd94f4f",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "nexusflow-iot",
+          "configurations": {
+            "android": "1:957887215582:android:76d7f95e1988b4dfd94f4f"
+          }
+        }
+      }
+    }
+  }
+}

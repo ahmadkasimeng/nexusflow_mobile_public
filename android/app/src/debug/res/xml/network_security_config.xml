@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Debug builds may connect to a developer's changing LAN address. Dart
+         still hides and rejects local HTTP unless ALLOW_INSECURE_LOCAL_MODE is
+         explicitly enabled. Release/profile builds use the strict main policy. -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
